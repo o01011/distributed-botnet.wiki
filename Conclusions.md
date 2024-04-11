@@ -1,0 +1,3 @@
+So, in wrapping up, this project has a lot of potential because, let's face it, DDoS attacks are a big deal for server owners. They need strong security measures like what we've built here.Even though our project is almost in the final stage but there's definitely a lot to do to improve that in the future.
+
+Overall, this project fills a real need in the world of network security. As we keep refining and improving it, it could become a useful instrument for keeping data safe and websites security.
